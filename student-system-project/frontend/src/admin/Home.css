@@ -1,0 +1,99 @@
+.home-container {
+  padding: 20px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dashboard-card {
+  flex: 1;
+  color: black;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.count {
+  font-size: 2rem;
+  color: #007bff;
+}
+
+.announcement-section {
+  margin-top: 40px;
+}
+
+.announcement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #0056b3;
+}
+
+.announcement-form {
+  margin-top: 15px;
+}
+
+.announcement-form textarea {
+  width: 100%;
+  height: 80px;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.form-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-actions button:first-child {
+  background-color: #28a745;
+  color: white;
+}
+
+.cancel-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.announcement-card {
+  background: #015ab4;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.date {
+  display: block;
+  font-size: 0.8rem;
+  color: gray;
+  margin-top: 5px;
+}
+.h2{
+    color: black;
+}
